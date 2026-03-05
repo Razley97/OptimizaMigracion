@@ -1,0 +1,24 @@
+{
+  "name": "migraops",
+  "version": "4.4.0",
+  "description": "MigraOps — AI-Powered Code Migration Engine by SII Group Chile",
+  "private": true,
+  "scripts": {
+    "dev": "concurrently -n server,client -c blue,green \"npm run dev:server\" \"npm run dev:client\"",
+    "dev:server": "cd server && npm run dev",
+    "dev:client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start",
+    "install:all": "npm install && cd server && npm install && cd ../client && npm install",
+    "setup": "npm run install:all && cp -n .env.example .env 2>/dev/null; echo '✅ Setup complete. Edit .env with your Anthropic API key, then run: npm run dev'"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["code-migration", "ai", "anthropic", "claude", "refactoring", "kotlin", "java", "python", "javascript", "typescript", "csharp"],
+  "author": "SII Group Chile",
+  "license": "MIT"
+}

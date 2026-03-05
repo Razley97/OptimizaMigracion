@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="MigraOps — AI-Powered Code Migration Engine. Migrate between JavaScript, TypeScript, Python, Java, Kotlin, C# with Claude AI analysis." />
+    <meta name="theme-color" content="#0a0a0a" />
+    <title>MigraOps v4.4 — SII Group Chile</title>
+    <style>
+      /* Critical CSS — prevents flash of unstyled content */
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      body {
+        font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+        background: #0a0a0a;
+        color: #e5e7eb;
+        min-height: 100vh;
+        overflow-x: hidden;
+      }
+      #root {
+        min-height: 100vh;
+        display: flex;
+        flex-direction: column;
+      }
+      /* Loading state */
+      #root:empty::after {
+        content: 'Cargando MigraOps...';
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        font-size: 14px;
+        color: #6b7280;
+        letter-spacing: 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
